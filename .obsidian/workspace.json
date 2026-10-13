@@ -1,0 +1,435 @@
+{
+  "main": {
+    "id": "07661e9516690338",
+    "type": "split",
+    "children": [
+      {
+        "id": "cdbc23f384aa851a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7e4e15d44d81773f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Introduction/Humanitarian Activities.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Humanitarian Activities"
+            }
+          },
+          {
+            "id": "a4f026721d727fbd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Accommodation/N201.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "N201"
+            }
+          },
+          {
+            "id": "5c67aa81f61fad36",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Hospitality.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hospitality"
+            }
+          },
+          {
+            "id": "1db82b5f61923e38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Locker Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Locker Management"
+            }
+          },
+          {
+            "id": "570b7f20b891b4d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Food & Coupon Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Food & Coupon Management"
+            }
+          },
+          {
+            "id": "265bcffa9747b683",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Entry & Exit Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Entry & Exit Management"
+            }
+          },
+          {
+            "id": "0c878be2693c6dda",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Drinking Water Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Drinking Water Management"
+            }
+          },
+          {
+            "id": "8e7c71659fec3bef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Security Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Security Management"
+            }
+          },
+          {
+            "id": "cb282369279b4437",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/VIP & VVIP Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "VIP & VVIP Management"
+            }
+          },
+          {
+            "id": "91dd6032d1aeb484",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Scholarship Orientation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scholarship Orientation"
+            }
+          },
+          {
+            "id": "98bfdcf1fc11aa50",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Stall Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Stall Management"
+            }
+          },
+          {
+            "id": "ae4d8b129cc5d94e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Pooja Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pooja Management"
+            }
+          },
+          {
+            "id": "1baf0e39f720e568",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Accommodation/N201.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "N201"
+            }
+          },
+          {
+            "id": "a2b9d8be41bcffe8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03 Operations & Committees/Accommodation/N201.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "N201"
+            }
+          },
+          {
+            "id": "ba7375f77fbb886b",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Untitled.base",
+                "viewName": "View"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled"
+            }
+          }
+        ],
+        "currentTab": 14
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b0f5b89c7c2fd641",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c5904cc7aa6a58a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58daaff3d944fd34",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2703a48f1a38aee2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e50e101355a5ef66",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "326001748bbdee79",
+    "type": "split",
+    "children": [
+      {
+        "id": "11df176ab3342462",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a20cd674b7c4f427",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Visit Overview.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e2b19441cb520d37",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Visit Overview.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5241dfd43946fc10",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "905fed6fb78e53f6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "dfde7b8a7f5a0136",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Visit Overview.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "df11d99359bf7120",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "ba7375f77fbb886b",
+  "lastOpenFiles": [
+    "Untitled.base",
+    "Untitled.canvas",
+    "2026-10-13.md",
+    "03 Operations & Committees/Accommodation/N202.md",
+    "03 Operations & Committees/Accommodation/N201.md",
+    "01 Introduction/Amma.md",
+    "03 Operations & Committees/Stall Management.md",
+    "03 Operations & Committees/VIP & VVIP Management.md",
+    "03 Operations & Committees/Pooja Management.md",
+    "01 Introduction/Amrita Institutions.md",
+    "03 Operations & Committees/Hospitality.md",
+    "Untitled/desktop.ini",
+    "03 Operations & Committees/Accommodation",
+    "03 Operations & Committees/Untitled.md",
+    "02 Event Overview/Event Schedule.md",
+    "03 Operations & Committees/Scholarship Orientation.md",
+    "03 Operations & Committees/Security Management.md",
+    "03 Operations & Committees/Drinking Water Management.md",
+    "03 Operations & Committees/Entry & Exit Management.md",
+    "03 Operations & Committees/Food & Coupon Management.md",
+    "03 Operations & Committees/Locker Management.md",
+    "03 Operations & Committees",
+    "01 Introduction/Humanitarian Activities.md",
+    "Untitled 1/desktop.ini",
+    "Untitled 1",
+    "02 Event Overview",
+    "Visit Overview.md",
+    "Accomdation",
+    "01 Introduction/Mata.jpeg",
+    "Visit Planning/Pooja Management.md",
+    "Visit Planning/desktop.ini",
+    "Visit Planning",
+    "Welcome.md",
+    "01 Introduction"
+  ]
+}

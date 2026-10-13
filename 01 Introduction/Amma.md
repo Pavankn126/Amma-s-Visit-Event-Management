@@ -3,7 +3,7 @@
 
 # About Amma
 
-Mata Amritanandamayi Devi, widely known as Amma, is an Indian spiritual leader whose teachings emphasize love, compassion, and selfless service. She is recognized internationally for her spiritual activities and humanitarian work.
+Mata Amritanandamayi Devi, widely known as Amma, is an Indian spiritual leader whose teachings emphasize love, compassion, and selfless service. She is recognized internationally for her spiritual activities and humanitarian work. 
 
 ## Early Life and Background
 
