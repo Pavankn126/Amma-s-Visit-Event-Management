@@ -207,13 +207,14 @@
             "id": "ba7375f77fbb886b",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.base",
-                "viewName": "View"
+                "file": "02 Event Overview/Event Schedule.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "Event Schedule"
             }
           }
         ],
@@ -397,9 +398,10 @@
   },
   "active": "ba7375f77fbb886b",
   "lastOpenFiles": [
+    "Untitled 1.canvas",
+    "2026-10-13.md",
     "Untitled.base",
     "Untitled.canvas",
-    "2026-10-13.md",
     "03 Operations & Committees/Accommodation/N202.md",
     "03 Operations & Committees/Accommodation/N201.md",
     "01 Introduction/Amma.md",
@@ -429,7 +431,6 @@
     "Visit Planning/Pooja Management.md",
     "Visit Planning/desktop.ini",
     "Visit Planning",
-    "Welcome.md",
-    "01 Introduction"
+    "Welcome.md"
   ]
 }
